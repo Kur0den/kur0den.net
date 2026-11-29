@@ -108,6 +108,19 @@
       "name": "KSPD-ICB局",
       "prefix": "907",
       "unavailable": false
+    },
+    {
+      "identifier": "ea854d25-5259-403f-aef2-bb6328df7b5a",
+      "mantela": "https://shotayagami.github.io/yagami-mantela/mantela.json",
+      "name": "やがみ局",
+      "prefix": "683"
+    },
+    {
+      "identifier": "_seitendan-tel",
+      "mantela": "https://seitendan.com/.well-known/mantela.json",
+      "name": "seitendan-tel",
+      "prefix": "211",
+      "unavailable": true
     }
   ],
   "version": "0.1.0"
