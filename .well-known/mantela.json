@@ -120,7 +120,7 @@
       "mantela": "https://seitendan.com/.well-known/mantela.json",
       "name": "seitendan-tel",
       "prefix": "211",
-      "unavailable": true
+      "unavailable": false
     }
   ],
   "version": "0.1.0"
