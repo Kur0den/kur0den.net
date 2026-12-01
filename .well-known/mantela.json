@@ -116,9 +116,9 @@
       "prefix": "683"
     },
     {
-      "identifier": "_seitendan-tel",
+      "identifier": "a1d9fe8a-4bb7-4a98-b4ee-ba9a378b7619",
       "mantela": "https://seitendan.com/.well-known/mantela.json",
-      "name": "seitendan-tel",
+      "name": "Seitendan-PBX",
       "prefix": "211",
       "unavailable": false
     }
